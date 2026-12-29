@@ -44,8 +44,7 @@
     "education": "Eğitim"
   },
   "footer": {
-    "rights": "Tüm hakları saklıdır.",
-    "builtWith": "Bu site React ve Vite ile geliştirilmiştir."
+    "rights": "Tüm hakları saklıdır."
   },
   "contact": {
     "subject": "İletişim",

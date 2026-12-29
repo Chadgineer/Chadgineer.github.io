@@ -107,7 +107,7 @@ const App = () => {
   // Sayfa dilini ve başlığını seçili dile göre güncelle
   useEffect(() => {
     document.documentElement.lang = currentLang;
-    document.title = `${personalInfo.name} (${personalInfo.nickname}) - ${t('personal.title')}`;
+    document.title = `${personalInfo.nickname} - ${t('personal.title')}`;
   }, [currentLang, t]);
 
   const handleContactSubmit = (e) => {
@@ -137,7 +137,7 @@ const App = () => {
       <header className="sticky top-0 z-50 border-b border-white/5 bg-gray-950/70 backdrop-blur-md">
         <nav className="mx-auto flex max-w-5xl items-center justify-between px-4 py-3">
           <a href="#top" className="flex items-center gap-2 font-semibold text-white">
-            <Gamepad2 className="h-6 w-6 text-blue-400" />
+            <img src="/logo.svg" alt="" width="32" height="32" className="h-8 w-8 rounded-lg" />
             <span>{personalInfo.nickname}</span>
           </a>
           <div className="flex items-center gap-2 sm:gap-6">
@@ -171,17 +171,21 @@ const App = () => {
         {/* Hero */}
         <section className="fade-up flex flex-col items-center py-20 text-center md:py-28">
           <div className="mb-8 rounded-3xl bg-gradient-to-br from-blue-500 via-purple-500 to-pink-500 p-[2px] shadow-2xl shadow-purple-900/40">
-            <div className="flex h-24 w-24 items-center justify-center rounded-[22px] bg-gray-950">
-              <Gamepad2 className="h-12 w-12 text-blue-300" strokeWidth={1.5} />
-            </div>
+            <img
+              src="/logo.svg"
+              alt={`${personalInfo.nickname} logo`}
+              width="128"
+              height="128"
+              className="h-32 w-32 rounded-[22px]"
+            />
           </div>
 
           <span className="mb-4 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-sm text-gray-400">
-            @{personalInfo.nickname}
+            {personalInfo.name}
           </span>
 
-          <h1 className="mb-3 bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400 bg-clip-text pb-1 text-5xl font-extrabold tracking-tight text-transparent md:text-7xl">
-            {personalInfo.name}
+          <h1 className="mb-1 bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400 bg-clip-text pb-3 text-5xl font-extrabold tracking-tight text-transparent md:text-7xl">
+            {personalInfo.nickname}
           </h1>
 
           <p className="mb-6 text-xl font-medium text-gray-300 md:text-2xl">
@@ -407,8 +411,7 @@ const App = () => {
       <footer className="relative border-t border-white/5">
         <div className="mx-auto flex max-w-5xl flex-col items-center justify-between gap-4 px-4 py-8 text-sm text-gray-500 sm:flex-row">
           <div className="text-center sm:text-left">
-            <p>© {new Date().getFullYear()} {personalInfo.name} ({personalInfo.nickname}). {t('footer.rights')}</p>
-            <p className="mt-1 text-xs text-gray-600">{t('footer.builtWith')}</p>
+            <p>© {new Date().getFullYear()} {personalInfo.nickname}. {t('footer.rights')}</p>
           </div>
           <div className="flex gap-1">
             {socials.map(({ label, href, Icon }) => (

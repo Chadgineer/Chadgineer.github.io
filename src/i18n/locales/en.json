@@ -44,8 +44,7 @@
     "education": "Education"
   },
   "footer": {
-    "rights": "All rights reserved.",
-    "builtWith": "This site is built with React and Vite."
+    "rights": "All rights reserved."
   },
   "contact": {
     "subject": "Contact",
