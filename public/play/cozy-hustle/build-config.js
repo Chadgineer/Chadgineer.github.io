@@ -1,6 +1,6 @@
 // Otomatik yazıldı: npm run cozy:build
 window.COZY_BUILD = {
-  "version": "20261229205934",
+  "version": "20261230094256",
   "loaderUrl": "Build/Web.loader.js",
   "dataUrl": "Build/Web.data.unityweb",
   "frameworkUrl": "Build/Web.framework.js.unityweb",
